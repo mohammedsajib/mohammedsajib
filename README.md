@@ -6,13 +6,14 @@
 </p>
 
 ---
+
 ## 🚀 About Me
 
-🎯 Aspiring AI/ML Engineer from Bangladesh 🇧🇩
+🎯 AI/ML Engineer from Bangladesh 🇧🇩
 
-- 🌱 Currently learning **Machine Learning, Deep Learning & Data Science**
-- 💻 Building AI/ML Projects using Python & Scikit-Learn
-- 📊 Exploring Kaggle Datasets
+- 🌱 Currently learning **FastAPI, SQL, Computer Vision & MLOps**
+- 💻 Building end-to-end ML/DL projects and deploying models as APIs
+- 📊 Working with real Kaggle datasets
 - 📚 Learning every day and improving my problem-solving skills
 - 🎯 Goal: Become an AI/ML Engineer by 2027
 
@@ -22,17 +23,23 @@
 
 ### Programming
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
 ### Data Science
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-white?style=for-the-badge)
 ![Seaborn](https://img.shields.io/badge/Seaborn-blue?style=for-the-badge)
 
-### Machine Learning
+### Machine Learning & Deep Learning
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter)
 ![Google Colab](https://img.shields.io/badge/Google-Colab-F9AB00?style=for-the-badge&logo=googlecolab)
+
+### Backend & Databases
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 ### Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
@@ -41,8 +48,14 @@
 
 ---
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/mohammedsajib.official) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammedsajib) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mdsajibmia1100@gmail.com)
+## 🌐 Socials
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mohammedsajib.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammedsajib)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/mohammedsajib)
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/mohammedsajib.official)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mdsajibmia1100@gmail.com)
+
 ---
 
 ## 📈 Current Learning Roadmap
@@ -56,6 +69,8 @@
 - ✅ Machine Learning
 - ✅ Deep Learning
 - ✅ NLP
+- 🔄 FastAPI
+- 🔄 SQL
 - ⏳ Computer Vision
 - ⏳ MLOps
 
@@ -63,20 +78,29 @@
 
 ## 🚀 Featured Projects
 
-📌 California Housing Price Prediction
+### 🏠 [House Price Prediction](https://github.com/mohammedsajib/house-price-prediction)
+End-to-end house price prediction using Python, Pandas, Scikit-learn, and Random Forest Regression on 50,000 records. Test set RMSE: **27,012.45**.
 
-📌 Titanic Survival Prediction
+### 📰 [Fake News Detection](https://github.com/mohammedsajib/Fake-News-Detection-using-Machine-Learning)
+Fake news detection using TF-IDF and Logistic Regression on the WELFake dataset. Accuracy: **95.39%**.
 
-📌 Student Performance Analysis
+### 🏦 [Bank Marketing Subscription Prediction](https://github.com/mohammedsajib/Bank-Marketing-Subscription-Prediction)
+Predicting whether a bank customer will subscribe to a term deposit, using the UCI Bank Marketing dataset (45,211 rows). Compared Logistic Regression, Random Forest, and XGBoost — XGBoost performed best with **91.06% accuracy**.
 
-📌 Kaggle Machine Learning Projects
+### 👤 [Face Age Detection (CNN)](https://github.com/mohammedsajib/faces-age-detection-cnn)
+A PyTorch CNN model that classifies facial images into Young, Middle, and Old age groups. Best validation accuracy: **79.86%**, weighted F1-score: **0.79**.
 
-*(More projects coming soon...)*
+### 🎬 [IMDB Movie Reviews Sentiment Analysis](https://github.com/mohammedsajib/IMDB-Movie-Reviews-Sentiment-Analysis)
+Sentiment analysis of 50,000 IMDb movie reviews using NLP and machine learning in Python.
+
+### 💰 [Adult Income Prediction](https://github.com/mohammedsajib/adult-income-prediction)
+End-to-end Adult Census Income Classification using Machine Learning and XGBoost.
 
 ---
 
 ## 🌍 Connect With Me
 
+- Portfolio: https://mohammedsajib.vercel.app/
 - GitHub: https://github.com/mohammedsajib
 - LinkedIn: https://linkedin.com/in/mohammedsajib
 - Kaggle: https://kaggle.com/mohammedsajib
